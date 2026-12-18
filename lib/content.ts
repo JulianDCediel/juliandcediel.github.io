@@ -130,6 +130,10 @@ const es: Content = {
         description:
           "Intranet para la empresa DistriMuebles sobre 5 servidores Windows Server 2022 virtualizados, con Active Directory organizado por áreas y roles, DNS, DHCP y servidor de archivos. Sobre Apache publiqué SuiteCRM, OrangeHRM, osTicket, Moodle y Dolibarr, cada uno con su nombre interno.",
         tags: ["Windows Server", "Active Directory", "DNS", "DHCP", "KVM"],
+        links: [
+          { label: "Código", href: "https://github.com/JulianDCediel/intranet-corporativa-distrimuebles" },
+          { label: "Documento final", href: "https://github.com/JulianDCediel/intranet-corporativa-distrimuebles/blob/main/docs/Documento-Final-Intranet-DistriMuebles.pdf" },
+        ],
       },
       {
         title: "Diseño de red celular",
@@ -282,6 +286,10 @@ const en: Content = {
         description:
           "Intranet for the company DistriMuebles on 5 virtualized Windows Server 2022 machines, with Active Directory organized by department and role, DNS, DHCP and a file server. On Apache I deployed SuiteCRM, OrangeHRM, osTicket, Moodle and Dolibarr, each with its own internal hostname.",
         tags: ["Windows Server", "Active Directory", "DNS", "DHCP", "KVM"],
+        links: [
+          { label: "Code", href: "https://github.com/JulianDCediel/intranet-corporativa-distrimuebles" },
+          { label: "Final report", href: "https://github.com/JulianDCediel/intranet-corporativa-distrimuebles/blob/main/docs/Documento-Final-Intranet-DistriMuebles.pdf" },
+        ],
       },
       {
         title: "Cellular network design",
