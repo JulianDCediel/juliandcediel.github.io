@@ -62,7 +62,7 @@ const es: Content = {
       "Los datos viven en PostgreSQL y el catálogo público se lee desde MongoDB (patrón CQRS). El nombre, el logo, los colores y los textos de la tienda se cambian desde el panel, así que sirve para cualquier pastelería.",
     ],
     tags: ["FastAPI", "Next.js", "TypeScript", "PostgreSQL", "MongoDB", "Docker", "Factus DIAN", "WhatsApp API", "Gemini AI"],
-    privateNote: "El código es privado por ser mi proyecto de grado. Si quieres verlo, escríbeme y te doy acceso.",
+    links: [{ label: "Código", href: "https://github.com/JulianDCediel/proyecto-pasteleria" }],
     shots: [
       { src: "/img/tienda-inicio.webp", caption: "Tienda web para los clientes" },
       { src: "/img/tienda-producto.webp", caption: "Detalle de producto con reseñas" },
