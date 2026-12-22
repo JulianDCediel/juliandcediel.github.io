@@ -1,6 +1,6 @@
 # Portafolio de Julián Cediel
 
-Mi portafolio personal, publicado en https://juliandcediel.github.io. Está hecho con Next.js y Tailwind CSS como sitio estático, se puede ver en español o en inglés y se publica solo en GitHub Pages cada vez que hay un cambio en la rama `main`.
+Mi portafolio personal, publicado en https://juliancediel.dev. Está hecho con Next.js y Tailwind CSS como sitio estático, se puede ver en español o en inglés y se publica solo en GitHub Pages cada vez que hay un cambio en la rama `main`.
 
 ## Cómo editarlo
 
