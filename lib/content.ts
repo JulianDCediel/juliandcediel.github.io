@@ -183,6 +183,7 @@ const es: Content = {
     ],
     certsTitle: "Certificaciones",
     certs: [
+      { name: "Data Analytics Certificate, programa de analítica de datos SDDE ", issuer: "IBM SkillsBuild", date: "Dic 2026" },
       { name: "Cybersecurity Professional Certificate", issuer: "IBM SkillsBuild", date: "Sep 2026" },
       { name: "AI Fundamentals", issuer: "IBM SkillsBuild", date: "Ago 2026" },
       { name: "Data Fundamentals", issuer: "IBM SkillsBuild", date: "Ago 2026" },
@@ -342,6 +343,7 @@ const en: Content = {
     ],
     certsTitle: "Certifications",
     certs: [
+      { name: "Data Analytics Certificate, programa de analítica de datos SDDE ", issuer: "IBM SkillsBuild", date: "Dec 2026" },
       { name: "Cybersecurity Professional Certificate", issuer: "IBM SkillsBuild", date: "Sep 2026" },
       { name: "AI Fundamentals", issuer: "IBM SkillsBuild", date: "Aug 2026" },
       { name: "Data Fundamentals", issuer: "IBM SkillsBuild", date: "Aug 2026" },
