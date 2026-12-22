@@ -24,7 +24,7 @@ type Content = {
     date: string;
     description: string[];
     tags: string[];
-    privateNote: string;
+    links?: { label: string; href: string }[];
     shots: { src: string; caption: string }[];
   };
   projects: { title: string; dev: string; infra: string; dev_items: Project[]; infra_items: Project[] };
@@ -221,7 +221,7 @@ const en: Content = {
       "Data lives in PostgreSQL and the public catalog is read from MongoDB (CQRS pattern). The store name, logo, colors and texts can be changed from the panel, so it works for any bakery.",
     ],
     tags: ["FastAPI", "Next.js", "TypeScript", "PostgreSQL", "MongoDB", "Docker", "Factus DIAN", "WhatsApp API", "Gemini AI"],
-    privateNote: "The code is private because it's my degree project. Reach out and I'll be happy to give you access.",
+    links: [{ label: "Code", href: "https://github.com/JulianDCediel/proyecto-pasteleria" }],
     shots: [
       { src: "/img/tienda-inicio.webp", caption: "Customer web store" },
       { src: "/img/tienda-producto.webp", caption: "Product page with reviews" },

@@ -115,7 +115,21 @@ export default function Home() {
           <div className="mt-10">
             <Gallery shots={t.featured.shots} closeLabel={t.close} />
           </div>
-          <p className="mt-6 text-sm text-zinc-500">{t.featured.privateNote}</p>
+          {t.featured.links && (
+            <div className="mt-6 flex gap-4 text-sm">
+              {t.featured.links.map((link) => (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  {link.label} ↗
+                </a>
+              ))}
+            </div>
+          )}
         </Section>
 
         <Section id="otros" title={t.projects.title}>
